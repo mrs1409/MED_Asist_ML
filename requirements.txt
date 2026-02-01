@@ -1,0 +1,26 @@
+# Core RAG Dependencies
+langchain
+langchain-community
+langchain-openai
+
+# Vector Database
+chromadb
+
+# Embeddings
+sentence-transformers
+openai
+
+# Document Loaders
+pypdf
+python-docx
+pandas
+openpyxl
+
+# UI
+streamlit
+streamlit-chat
+
+# Utilities
+python-dotenv
+tiktoken
+tqdm
